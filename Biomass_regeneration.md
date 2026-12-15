@@ -1,7 +1,7 @@
 ---
 title: "LandR _Biomass_regeneration_ Manual"
 subtitle: "v.1.1.0.9001"
-date: "Last updated: 2026-12-05"
+date: "Last updated: 2026-12-15"
 output:
   bookdown::html_document2:
     toc: true
